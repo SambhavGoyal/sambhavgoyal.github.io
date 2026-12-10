@@ -1,0 +1,18 @@
+---
+title: "Extreme Value Analysis"
+description: "Using concepts from statistics for extremes to analyze near misses and their association with crash risk"
+
+image: "/images/research/EVT.png"
+toc: false
+---
+![Example of Extreme Value Analysis for pedestrian near miss analysis](/images/research/EVT.png)
+
+### Related Projects
+
+- Temporal Crash Risk Assessment and Prioritization at Unsignalized Intersections in Mixed Traffic Conditions
+
+- Safety Implications of Exclusive Motorcycle Lanes on Non-urban Highways
+
+- Integrating conflicts and flow dynamics for proactive work zone safety: A Bayesian EVT Approach
+
+- Crash Risk Assessments for Vulnerable Road Users in mixed and less organized traffic

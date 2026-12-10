@@ -1,0 +1,15 @@
+---
+title: "Exclusive Two-Wheeler Lanes"
+description: "Evaluating how dedicated motorcycle lanes affect safety on highways and at intersections."
+
+image: "/images/research/EMCL.png"
+toc: false
+---
+
+![Pilot Implementation of an Exclusive Two Wheeler Lane at Jammu, India ](/images/research/EMCL.png)
+
+### Related Projects
+
+- Safety Implications of Exclusive Motorcycle Lanes on Non-urban Highways
+
+- Toward Safer Movement of Riders: Evaluating Dedicated Two-Wheeler Lanes at Intersections

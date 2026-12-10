@@ -1,16 +1,146 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "sambhavgoyal.github.io",
+    "objectID": "more/skills.html",
+    "href": "more/skills.html",
+    "title": "Skills and Certifications",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Transportation Engineering\n\nTraffic Safety Analysis\nConflict Studies\nRoad User Behaviour\nTransportation Modelling\n\nProgramming\n\nPython\nR\nMATLAB\n\nMachine Learning and Artificial Intelligence\n\nComputer Vision\nReinforcement Learning\nImitation Learning\n\nStatistical Analyses\n\nBayesian Analysis\nExtreme Value Analysis",
+    "crumbs": [
+      "Skills and Certifications"
+    ]
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "more/skills.html#skills-and-methods",
+    "href": "more/skills.html#skills-and-methods",
+    "title": "Skills and Certifications",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "Transportation Engineering\n\nTraffic Safety Analysis\nConflict Studies\nRoad User Behaviour\nTransportation Modelling\n\nProgramming\n\nPython\nR\nMATLAB\n\nMachine Learning and Artificial Intelligence\n\nComputer Vision\nReinforcement Learning\nImitation Learning\n\nStatistical Analyses\n\nBayesian Analysis\nExtreme Value Analysis",
+    "crumbs": [
+      "Skills and Certifications"
+    ]
+  },
+  {
+    "objectID": "more/skills.html#list-of-certifications",
+    "href": "more/skills.html#list-of-certifications",
+    "title": "Skills and Certifications",
+    "section": "List of Certifications",
+    "text": "List of Certifications\n\nAI foundations: Neural Networks (Linkedin Learning)\nAI foundations: Thinking Machines (Linkedin Learning)\nIntroduction to Deep Learning & Neural Networks with Keras (Coursera)\nIntro to Statistics (Coursera-Stanford Online)\nInferential Statistical Analysis with Python (Coursera-UMichigan)\nInferential Statistics & Regression Techniques for Data Analysis and Modelling in Research (Workshop at VNIT Nagpur)\nData Analysis with R Programming (Coursera-Google)\nFrom Zero to NVivo 11 - Qualitative data analysis with NVivo (Udemy)\nFundamentals of Visualization with Tableau (Coursera)",
+    "crumbs": [
+      "Skills and Certifications"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Sambhav Goyal",
+    "section": "",
+    "text": "I am a Ph.D. student in the Department of Civil Engineering at the University of British Columbia, Vancouver.\nMy research focuses on road safety and vulnerable road user behaviour in mixed traffic, using Bayesian statistics, extreme value theory, and machine learning."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Sambhav Goyal",
+    "section": "",
+    "text": "I am a Ph.D. student in the Department of Civil Engineering at the University of British Columbia, Vancouver.\nMy research focuses on road safety and vulnerable road user behaviour in mixed traffic, using Bayesian statistics, extreme value theory, and machine learning."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Sambhav Goyal",
+    "section": "Education",
+    "text": "Education\nPh.D. in Transportation Engineering\nUniversity of British Columbia, Vancouver, Canada\nSeptember 2026–present\nM.A.Sc. in Civil Engineering\nUniversity of British Columbia, Vancouver, Canada\n2024–2026\nB.Tech. in Civil Engineering\nIndian Institute of Technology Jammu, India\n2020–2024\n\n\n\n\n\n\nWarning\n\n\n\nThis website was created for STAT 545B and is being expanded to showcase my research."
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "Here is the list of projects I have worked on, with a detailed list of publications.\n\n\n\n\n\n\n\n\n\n\nExclusive Two-Wheeler Lanes\n\n\nEvaluating how dedicated motorcycle lanes affect safety on highways and at intersections.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nExtreme Value Analysis\n\n\nUsing concepts from statistics for extremes to analyze near misses and their association with crash risk\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWork Zone Safety and Operations\n\n\nDeveloping Safety Aware Fundamental Diagrams for developing technologies for smoother work zone operations.\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/areas/workzone.html",
+    "href": "research/areas/workzone.html",
+    "title": "Work Zone Safety and Operations",
+    "section": "",
+    "text": "Association of Work Zone Safety with Fundamental Speed-Density Traffic Flow Relationship"
+  },
+  {
+    "objectID": "research/areas/workzone.html#related-project",
+    "href": "research/areas/workzone.html#related-project",
+    "title": "Work Zone Safety and Operations",
+    "section": "Related Project",
+    "text": "Related Project\n\nIntegrating conflicts and flow dynamics for proactive work zone safety"
+  },
+  {
+    "objectID": "research/areas/evt.html",
+    "href": "research/areas/evt.html",
+    "title": "Extreme Value Analysis",
+    "section": "",
+    "text": "Example of Extreme Value Analysis for pedestrian near miss analysis\n\n\n\nRelated Projects\n\nTemporal Crash Risk Assessment and Prioritization at Unsignalized Intersections in Mixed Traffic Conditions\nSafety Implications of Exclusive Motorcycle Lanes on Non-urban Highways\nIntegrating conflicts and flow dynamics for proactive work zone safety: A Bayesian EVT Approach\nCrash Risk Assessments for Vulnerable Road Users in mixed and less organized traffic"
+  },
+  {
+    "objectID": "research/areas/emcl.html",
+    "href": "research/areas/emcl.html",
+    "title": "Exclusive Two-Wheeler Lanes",
+    "section": "",
+    "text": "Pilot Implementation of an Exclusive Two Wheeler Lane at Jammu, India\n\n\n\nRelated Projects\n\nSafety Implications of Exclusive Motorcycle Lanes on Non-urban Highways\nToward Safer Movement of Riders: Evaluating Dedicated Two-Wheeler Lanes at Intersections"
+  },
+  {
+    "objectID": "research/publications.html",
+    "href": "research/publications.html",
+    "title": "Publications & Presentations",
+    "section": "",
+    "text": "Goyal, S., Gore, N., Easa, S. M., Arkatkar, S., & Sayed, T. (2026). Integrating conflicts and flow dynamics for proactive work zone safety: a Bayesian EVT approach. Transportmetrica A: Transport Science. Paper Link\nGoyal, S., Saini, H. K., Kathuria, A., & Jain, U. (2026). Toward Safer Movement of Riders: Evaluating Dedicated Two-Wheeler Lanes at Intersections. Transportation Research Record: Journal of the Transportation Research Board, 2680(1), 50-72. Paper Link\nSaini, H. K., Goyal, S., & Kathuria, A. (2025). A Bayesian hierarchical extreme value theory approach to investigate the safety implications of exclusive motorcycle lanes on non-urban highways. Transportmetrica B: Transport Dynamics, 13(1). Paper Link\nGoyal, S., Lanzaro, G., Arkatkar, S., & Sayed, T. (2026). Understanding Crash Risk Dynamics between Vehicles and Vulnerable Road Users in Mixed and Less Organized Traffic Environments. Journal of Transportation Engineering, Part A: Systems (Article in Press)\n\n\n\n\n\nGoyal, S., Gore, N., Easa, S. M., Arkatkar, S. Temporal Crash Risk Assessment and Prioritization at Unsignalized Intersections in Mixed Traffic.\nGandhi, P.S., Goyal, S., Sharma, N., Ojha, A. The Nudge Effect: Enhancing Road Sign Comprehension with Informative Billboards\nGoyal, S., Lanzaro, G., Arkatkar, S., & Sayed, T. Modelling Vulnerable Road User Interaction Behaviour in Heterogeneous Traffic: A Markov Game Multi-Agent IRL Approach\nGoyal, S., Lanzaro, G., & Sayed, T. Transferring Pedestrian Decision-Making Across Traffic Environments Using Diffusion-Based Adversarial Inverse Reinforcement Learning"
+  },
+  {
+    "objectID": "research/publications.html#journal-publications",
+    "href": "research/publications.html#journal-publications",
+    "title": "Publications & Presentations",
+    "section": "",
+    "text": "Goyal, S., Gore, N., Easa, S. M., Arkatkar, S., & Sayed, T. (2026). Integrating conflicts and flow dynamics for proactive work zone safety: a Bayesian EVT approach. Transportmetrica A: Transport Science. Paper Link\nGoyal, S., Saini, H. K., Kathuria, A., & Jain, U. (2026). Toward Safer Movement of Riders: Evaluating Dedicated Two-Wheeler Lanes at Intersections. Transportation Research Record: Journal of the Transportation Research Board, 2680(1), 50-72. Paper Link\nSaini, H. K., Goyal, S., & Kathuria, A. (2025). A Bayesian hierarchical extreme value theory approach to investigate the safety implications of exclusive motorcycle lanes on non-urban highways. Transportmetrica B: Transport Dynamics, 13(1). Paper Link\nGoyal, S., Lanzaro, G., Arkatkar, S., & Sayed, T. (2026). Understanding Crash Risk Dynamics between Vehicles and Vulnerable Road Users in Mixed and Less Organized Traffic Environments. Journal of Transportation Engineering, Part A: Systems (Article in Press)\n\n\n\n\n\nGoyal, S., Gore, N., Easa, S. M., Arkatkar, S. Temporal Crash Risk Assessment and Prioritization at Unsignalized Intersections in Mixed Traffic.\nGandhi, P.S., Goyal, S., Sharma, N., Ojha, A. The Nudge Effect: Enhancing Road Sign Comprehension with Informative Billboards\nGoyal, S., Lanzaro, G., Arkatkar, S., & Sayed, T. Modelling Vulnerable Road User Interaction Behaviour in Heterogeneous Traffic: A Markov Game Multi-Agent IRL Approach\nGoyal, S., Lanzaro, G., & Sayed, T. Transferring Pedestrian Decision-Making Across Traffic Environments Using Diffusion-Based Adversarial Inverse Reinforcement Learning"
+  },
+  {
+    "objectID": "research/publications.html#conference-presentations",
+    "href": "research/publications.html#conference-presentations",
+    "title": "Publications & Presentations",
+    "section": "Conference Presentations",
+    "text": "Conference Presentations\n\nSafety Analysis of Roundabouts using Surrogate Safety Measures: A Review. World Conference on Transportation Research, Montreal, QC, CA (2023)\nHow can transportation agencies use conflict data to assess intersection safety? ITE Canada Annual Conference, Victoria, BC, CA (2026)"
+  },
+  {
+    "objectID": "research/publications.html#theses-and-reports",
+    "href": "research/publications.html#theses-and-reports",
+    "title": "Publications & Presentations",
+    "section": "Theses and Reports",
+    "text": "Theses and Reports\n\nGoyal, S. (2026). Understanding behaviour of vulnerable road users in mixed and less organized traffic environments. M.A.Sc. Thesis, University of British Columbia. View Thesis\nGoyal, S. (2024). Evaluating Operational Performance of Intersections with Dedicated Two-Wheeler Lanes. Indian Institute of Technology Jammu (Undergraduate)"
+  },
+  {
+    "objectID": "more/awards.html",
+    "href": "more/awards.html",
+    "title": "Achievements",
+    "section": "",
+    "text": "Year\nAward / Scholarship\nAwarding Organization\n\n\n\n\n2024\nProf. Ashok K Ahuja Steel Structures Award\nIIT Jammu\n\n\n2023\nGlobalink Research Internship Award\nMitacs\n\n\n2020–2024\nSilver Jubilee Merit Scholarship\nSJVN\n\n\n2020\nMukhya Mantri Protsahan Yojana\nGovernment of Himachal Pradesh",
+    "crumbs": [
+      "Achievements"
+    ]
+  },
+  {
+    "objectID": "more/awards.html#scholarships-and-awards",
+    "href": "more/awards.html#scholarships-and-awards",
+    "title": "Achievements",
+    "section": "",
+    "text": "Year\nAward / Scholarship\nAwarding Organization\n\n\n\n\n2024\nProf. Ashok K Ahuja Steel Structures Award\nIIT Jammu\n\n\n2023\nGlobalink Research Internship Award\nMitacs\n\n\n2020–2024\nSilver Jubilee Merit Scholarship\nSJVN\n\n\n2020\nMukhya Mantri Protsahan Yojana\nGovernment of Himachal Pradesh",
+    "crumbs": [
+      "Achievements"
+    ]
+  },
+  {
+    "objectID": "more/awards.html#technical-case-study-competitions",
+    "href": "more/awards.html#technical-case-study-competitions",
+    "title": "Achievements",
+    "section": "Technical Case Study Competitions:",
+    "text": "Technical Case Study Competitions:\n\nWinner: Combating Fire conducted by Forest Survey of India (FSI) (Inter IIT Civil Conclave 2021, IIT Roorkee)\nRunner Up: Case Study On Site Concrete Technology (Inter IIT Civil Conclave 2022, IIT Roorkee)",
+    "crumbs": [
+      "Achievements"
+    ]
   }
 ]

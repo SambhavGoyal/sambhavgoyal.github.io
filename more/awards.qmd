@@ -1,0 +1,20 @@
+---
+title: "Achievements"
+format: 
+  html:
+    toc: false
+---
+
+## Scholarships and Awards
+
+| Year | Award / Scholarship | Awarding Organization |
+|:---|:---|----|
+| 2024 | Prof. Ashok K Ahuja Steel Structures Award | IIT Jammu |
+| 2023 | Globalink Research Internship Award | Mitacs |
+| 2020–2024 | Silver Jubilee Merit Scholarship | SJVN |
+| 2020 | Mukhya Mantri Protsahan Yojana | Government of Himachal Pradesh |
+
+## Technical Case Study Competitions:
+
+- *Winner:* Combating Fire conducted by Forest Survey of India (FSI) (Inter IIT Civil Conclave 2021, IIT Roorkee)
+- *Runner Up:* Case Study On Site Concrete Technology (Inter IIT Civil Conclave 2022, IIT Roorkee)

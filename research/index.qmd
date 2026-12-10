@@ -1,0 +1,13 @@
+---
+title: "Research"
+listing:
+  - id: areas
+    contents: "areas/*.qmd"
+    type: grid
+---
+
+Here is the list of projects I have worked on, with a detailed [list of publications](publications.qmd).
+
+:::{#areas}
+:::
+

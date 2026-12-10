@@ -1,0 +1,37 @@
+---
+title: "Publications & Presentations"
+---
+
+## Journal Publications
+
+### Accepted
+
+- **Goyal, S.**, Gore, N., Easa, S. M., Arkatkar, S., & Sayed, T. (2026). Integrating conflicts and flow dynamics for proactive work zone safety: a Bayesian EVT approach. Transportmetrica A: Transport Science. [Paper Link](https://doi.org/10.1080/23249935.2026.2675053)
+
+- **Goyal, S.**, Saini, H. K., Kathuria, A., & Jain, U. (2026). Toward Safer Movement of Riders: Evaluating Dedicated Two-Wheeler Lanes at Intersections. Transportation Research Record: Journal of the Transportation Research Board, 2680(1), 50-72. [Paper Link](https://doi.org/10.1177/03611981251355505)
+
+- Saini, H. K., **Goyal, S.**, & Kathuria, A. (2025). A Bayesian hierarchical extreme value theory approach to investigate the safety implications of exclusive motorcycle lanes on non-urban highways. Transportmetrica B: Transport Dynamics, 13(1). [Paper Link](https://doi.org/10.1080/21680566.2025.2491672)
+
+- **Goyal, S.**, Lanzaro, G., Arkatkar, S., & Sayed, T. (2026). Understanding Crash Risk Dynamics between Vehicles and Vulnerable Road Users in Mixed and Less Organized Traffic Environments. Journal of Transportation Engineering, Part A: Systems (Article in Press)
+
+### Under Review
+
+- **Goyal, S.**, Gore, N., Easa, S. M., Arkatkar, S. Temporal Crash Risk Assessment and Prioritization at Unsignalized Intersections in Mixed Traffic.
+
+- Gandhi, P.S., **Goyal, S.**, Sharma, N., Ojha, A. The Nudge Effect: Enhancing Road Sign Comprehension with Informative Billboards
+
+- **Goyal, S.**, Lanzaro, G., Arkatkar, S., & Sayed, T. Modelling Vulnerable Road User Interaction Behaviour in Heterogeneous Traffic: A Markov Game Multi-Agent IRL Approach
+
+- **Goyal, S.**, Lanzaro, G., & Sayed, T. Transferring Pedestrian Decision-Making Across Traffic Environments Using Diffusion-Based Adversarial Inverse Reinforcement Learning
+
+## Conference Presentations
+
+- Safety Analysis of Roundabouts using Surrogate Safety Measures: A Review. World Conference on Transportation Research, Montreal, QC, CA (2023)
+
+- How can transportation agencies use conflict data to assess intersection safety? ITE Canada Annual Conference, Victoria, BC, CA (2026)
+
+## Theses and Reports
+
+- Goyal, S. (2026). Understanding behaviour of vulnerable road users in mixed and less organized traffic environments. M.A.Sc. Thesis, University of British Columbia. [View Thesis](https://open.library.ubc.ca/collections/ubctheses/24/items/1.0454478)
+
+- Goyal, S. (2024). Evaluating Operational Performance of Intersections with Dedicated Two-Wheeler Lanes. Indian Institute of Technology Jammu (Undergraduate)

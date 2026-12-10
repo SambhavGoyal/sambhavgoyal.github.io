@@ -3,20 +3,36 @@ project:
   output-dir: docs
 
 website:
-  title: "sambhavgoyal.github.io"
+  title: "Sambhav Goyal"
+  favicon: /images/SG_favicon.png
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: research/index.qmd
+        text: Research
+      - sidebar:More
+      
+  sidebar:
+    - id: More
+      title: "More"
+      style: "docked"
+      contents:
+      - href: more/awards.qmd
+        text: Achievements
+      - href: more/skills.qmd
+        text: Skills and Certifications
+  announcement:
+    content: "**New**: I started my PhD at UBC in September 2026!" 
+    position: below-navbar
+        
 
 format:
   html:
     theme:
-      - cosmo
+      - litera
       - brand
     css: styles.css
     toc: true
 
-editor: visual
 

@@ -1,11 +1,49 @@
 ---
-title: "sambhavgoyal.github.io"
+title: "Sambhav Goyal"
+about: 
+  template: trestles
+  image: /images/Sambhav_picture.png
+  
+  image-shape: round
+  image-width: 15em
+  links:
+    - icon: envelope
+      text: Email
+      href: "mailto:sambhav.goyal@ubc.ca"
+    - icon: github
+      text: GitHub
+      href: https://github.com/sambhavgoyal
+    - icon: linkedin
+      text: Linkedin
+      href: https://www.linkedin.com/in/sambhavgoyal2208/
+toc: false
 ---
 
-This is a Quarto website.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+## About me
 
-```{r}
-1 + 1
-```
+I am a Ph.D. student in the Department of Civil
+Engineering at the University of British Columbia, Vancouver.
+
+My research focuses on road safety and vulnerable road user
+behaviour in mixed traffic, using Bayesian statistics, extreme
+value theory, and machine learning.
+
+## Education
+
+**Ph.D. in Transportation Engineering**  
+University of British Columbia, Vancouver, Canada  
+September 2026–present
+
+**M.A.Sc. in Civil Engineering**  
+University of British Columbia, Vancouver, Canada  
+2024–2026
+
+**B.Tech. in Civil Engineering**  
+Indian Institute of Technology Jammu, India  
+2020–2024
+
+::: {.callout-warning}
+
+This website was created for STAT 545B and is being expanded to showcase my research.
+:::

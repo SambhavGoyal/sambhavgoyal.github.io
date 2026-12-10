@@ -1,0 +1,12 @@
+---
+title: "Work Zone Safety and Operations"
+description: "Developing Safety Aware Fundamental Diagrams for developing technologies for smoother work zone operations."
+
+image: "/images/research/WZ.png"
+toc: false
+---
+![Association of Work Zone Safety with Fundamental Speed-Density Traffic Flow Relationship](/images/research/WZ.png)
+
+## Related Project
+
+- Integrating conflicts and flow dynamics for proactive work zone safety

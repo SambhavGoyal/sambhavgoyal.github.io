@@ -1,0 +1,42 @@
+---
+title: "Skills and Certifications"
+toc: false
+---
+
+## Skills and Methods
+
+1.  Transportation Engineering
+
+    - Traffic Safety Analysis
+    - Conflict Studies
+    - Road User Behaviour
+    - Transportation Modelling
+
+2.  Programming
+
+    - Python
+    - R
+    - MATLAB
+
+3.  Machine Learning and Artificial Intelligence
+
+    - Computer Vision
+    - Reinforcement Learning
+    - Imitation Learning
+
+4.  Statistical Analyses
+
+    - Bayesian Analysis
+    - Extreme Value Analysis
+
+## List of Certifications
+
+- AI foundations: Neural Networks (Linkedin Learning)
+- AI foundations: Thinking Machines (Linkedin Learning)
+- Introduction to Deep Learning & Neural Networks with Keras (Coursera)
+- Intro to Statistics (Coursera-Stanford Online)
+- Inferential Statistical Analysis with Python (Coursera-UMichigan)
+- Inferential Statistics & Regression Techniques for Data Analysis and Modelling in Research (Workshop at VNIT Nagpur)
+- Data Analysis with R Programming (Coursera-Google)
+- From Zero to NVivo 11 - Qualitative data analysis with NVivo (Udemy)
+- Fundamentals of Visualization with Tableau (Coursera)
